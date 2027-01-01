@@ -90,4 +90,4 @@ Distributed under the MIT License. See the LICENSE file for complete terms.
 
 ***
 
-© 2026 TAVARDT. All rights reserved.
+© 2027 TAVARDT. All rights reserved.
